@@ -1,6 +1,6 @@
 ## description
-this is a data warehouse course project, its purpose to learn how to build a data warehouse using the dimensional modeling, and build an ETL
-for your data
+this is a data warehouse course project for a movie-rental store, the store needs to analyze its data by asking some business question
+the answers will help the store in the decision making and the future insights. 
 ---
 #### what I learned form this project?
 1. the difference between OLTP and data ware house (OLAP)
